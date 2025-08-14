@@ -161,7 +161,7 @@ type StoppedEvent struct {
 type StoppedEventBody struct {
 	Reason            string `json:"reason"`
 	Description       string `json:"description,omitempty"`
-	ThreadId          int    `json:"threadId,omitempty"`
+	ThreadId          int    `json:"threadId"`
 	PreserveFocusHint bool   `json:"preserveFocusHint,omitempty"`
 	Text              string `json:"text,omitempty"`
 	AllThreadsStopped bool   `json:"allThreadsStopped,omitempty"`
